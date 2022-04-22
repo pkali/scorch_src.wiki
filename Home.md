@@ -12,4 +12,4 @@ Memory layout (2022-04-22)
 * $777f - $9303: constants and artworks
 * $9304 - $9a99: variables
 * $9a9a - $bAff: FREE $2066 (8294) (due to P/M gfx alignment)
-* $bc00 - $bfff: P/M graphics (PMBASE = $b800)
+* $bb00 - $bfff: P/M graphics (PMBASE = $b800)

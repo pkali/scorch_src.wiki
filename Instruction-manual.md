@@ -6,7 +6,7 @@ First, what we know:
 	3. when a shell hits a tank or next to it - and here the amount of energy depends on the distance from the center of explosion and the type/impact force of the shell.
 
 And now defensive weapons:
-- Battery - immediately after activation increases the energy of the tank to the maximum (99 units)
+- Battery - immediately after activation increases energy of tank to the maximum (99 units)
 - Parachute - does not protect against energy loss due to a neighboring explosion, causes no energy loss during ONE fall. After such a fall it deactivates and a new parachute must be activated.
 - Strong Parachute - a parachute with its own energy  (99 units at the start), works the same way as Parachute (does not protect against neighboring explosion) except that it has its own energy resource. When tanks fall, the parachute energy is reduced first and if it reaches 0, the parachute is deactivated and the tank's energy is reduced.
 - Shield - the simplest shield works exactly opposite to the Parachute, it does not protect against energy loss during the fall, but protects against the energy loss caused by the adjacent explosion. It protects only once, no matter how strong the explosion is (even if it is only a "scratch") and immediately deactivates afterwards.

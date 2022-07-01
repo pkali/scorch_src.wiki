@@ -2,7 +2,7 @@ First, what we know:
 - Tanks have energy (and Ogres have layers - like onions) - at the start of 99 units
 - Tanks lose energy in 3 ways:
 	1. 1 unit after each shot is fired
-	2. when falling (one pixel down, 1 unit, and 1 pixel to the side), 1 unit (falling diagonally eats up more energy)
+	2. when falling (one pixel down, 2 units)
 	3. when a shell hits a tank or next to it - and here the amount of energy depends on the distance from the center of explosion and the type/impact force of the shell.
 
 And now defensive weapons:

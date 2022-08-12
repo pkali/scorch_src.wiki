@@ -46,21 +46,20 @@ The status line shows which player is currently allowed to take a shot and a set
 
 Here the keyboardology is simple, cursor keys or joystick: left/right - change the angle of the barrel, up/down - change the setting of the force of the shot.
 
-[SPACE] or joystick button pressed briefly - firing a shot
+* [SPACE] or joystick button pressed briefly - firing a shot
 
-[TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory)
+* [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory)
 
-key [I] or longer holding the joystick button - go to Inventory
-
+* [I] or longer holding the joystick button - go to Inventory
 Inventory is a screen (actually two) twinned with the shopping screen. The rules of movement are identical except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
 
-[M] key - disable/enable background music
+* [M] key - disable/enable background music
 
-[S] key - disable/enable effect sounds.
+* [S] key - disable/enable effect sounds.
 
-[START] - speed up some game animations
+* [START] - speed up some game animations
 
-During the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
+* [ESC] - during the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
 
 
 5. And here's a rundown of the description of how each weapon works, scoring rules, etc:

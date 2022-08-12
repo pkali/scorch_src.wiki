@@ -65,14 +65,14 @@ Here the keyboardology is simple, cursor keys or joystick: left/right - change t
 
 And here's a rundown of the description of how each weapon works, scoring rules, etc:
 
-## First, what we know about tank energy
+### First, what we know about tank energy
 - Tanks have energy (and Ogres have layers - like an onion) - at the start of 99 units
 - Energy tanks are depleted in 3 ways:
     1. 1 unit after each shot is fired
     2. While falling (one pixel down 2 units)
     3. at the moment of hitting a tank or next to it some projectile - and here the amount of energy subtracted depends on the distance from the center of the explosion and the type/power of the projectile.
 
-## How energy subtraction works (and makes money!)
+### How energy subtraction works (and makes money!)
 
 After each round the amount of money gained/lost is calculated this is done on the basis of two variables accumulated by each tank during the round. These variables are:
 
@@ -163,23 +163,23 @@ Only these points determine the order in the summary
 
 ## 6. And now defensive weapons:
 
-* White Flag - causes the surrender of the player (can sometimes be useful in a hopeless situation). The advantage is that by surrendering you don't give a big point to your opponents and don't cause one of them to gain by killing us, you also limit the loss of your energy that is also cash. And here also an important note - this is the only defensive weapon that can be deactivated. All you have to do is re-enter inventory and once again select its activation.
-* Battery - when activated, it recharges the tank's energy to full (99 units) and at the same time is the only defensive weapon that does not deactivate other defensive weapons when used.
-* Parachute - does not protect against loss of energy due to a neighboring explosion, makes you not lose energy during ONE fall. After such a fall, it deactivates and a new parachute must be activated.
-* Shield - the simplest shield works exactly the opposite of Parachute, it does not protect against energy loss while falling, instead it protects against energy loss caused by ONE adjacent explosion. It protects once, no matter how strong the explosion is (whether it's just a "scratch" or a direct hit with a nuke) and deactivates immediately afterwards.
-* Heavy Shield - a shield with its own energy (at the start of 99 units), it works the same as Shield (does not protect against falling) with the exception that it has its own energy resource. When exploding, the energy of this shield is reduced first, and if it reaches 0, the shield deactivates and further reduces the tank's energy. Due to this action, a tank with this type of shield can be "killed" by undermining it, because falling reduces the energy of the tank and not the shield.
-* Force Shield - the strongest shield - works just like Heavy Shield only that it is combined with Parachute. What is important in its case, falling does not take energy away from the shield or the tank. It is only taken away by hits.
-* Bouncy Castle - an aggressive weapon :) . It works as follows. In case of a direct hit on the tank (and cover), it causes the projectile to "bounce" in the opposite direction with the same force with which it was fired. In the absence of wind and a difference in level, the weapon then hits the tank that fired it. After such a bounce, it deactivates. As the weapon reacts in this way only to precise hits, it is also a shield that corresponds to the action of Heavy Shield and has 99 units at the start (you will probably have to rethink this value and give a smaller one here).
-* Mag Deflector - the second aggressive weapon :) . In case of a direct hit on a tank (and shield), it causes the hit point to move randomly to the left or right side of the protected tank, but not very far, so you can get "shrapnel" with stronger weapons. As in the case of Bouncy Castle, it is also a shield that corresponds to the action of Heavy Shield and has 99 units at the start (probably here too you will have to rethink this value and give a smaller one).
-* Nuclear Winter - adds nothing, takes nothing away :) - in fact, it is not so much a defensive weapon as a double-edged one. It floods the area with "radioactive" fallout, which is ordinary soil. If you do not have at hand any weapon that digs up the terrain, and for that a shield (preferably disposable), then after such "fallout" you will have to shoot yourself - because being underground is otherwise impossible. Alternatively, White Flag always remains.
-* Long Schlong - a special weapon :) - Costs a lot, doesn't really help with anything (except possibly digging yourself out but only when slightly buried but it has a cool name and looks cool :) - It can be activated independently of other defensive weapons and remains active until the end of the round (it cannot be deactivated).
+* **White Flag** - causes the surrender of the player (can sometimes be useful in a hopeless situation). The advantage is that by surrendering you don't give a big point to your opponents and don't cause one of them to gain by killing us, you also limit the loss of your energy that is also cash. And here also an important note - this is the only defensive weapon that can be deactivated. All you have to do is re-enter inventory and once again select its activation.
+* **Battery** - when activated, it recharges the tank's energy to full (99 units) and at the same time is the only defensive weapon that does not deactivate other defensive weapons when used.
+* **Parachute** - does not protect against loss of energy due to a neighboring explosion, makes you not lose energy during ONE fall. After such a fall, it deactivates and a new parachute must be activated.
+* **Shield** - the simplest shield works exactly the opposite of **Parachute**, it does not protect against energy loss while falling, instead it protects against energy loss caused by ONE adjacent explosion. It protects once, no matter how strong the explosion is (whether it's just a "scratch" or a direct hit with a nuke) and deactivates immediately afterwards.
+* **Heavy Shield** - a shield with its own energy (at the start of 99 units), it works the same as **Shield** (does not protect against falling) with the exception that it has its own energy resource. When exploding, the energy of this shield is reduced first, and if it reaches 0, the shield deactivates and further reduces the tank's energy. Due to this action, a tank with this type of shield can be "killed" by undermining it, because falling reduces the energy of the tank and not the shield.
+* **Force Shield** - the strongest shield - works just like Heavy Shield only that it is combined with **Parachute**. What is important in its case, falling does not take energy away from the shield or the tank. It is only taken away by hits.
+* **Bouncy Castle** - a passive-aggressive weapon :) . It works as follows. In case of a direct hit on the tank (and cover), it causes the projectile to "bounce" in the opposite direction with the same force with which it was fired. In the absence of wind and a difference in level, the weapon then hits the tank that fired it. After such a bounce, it deactivates. As the weapon reacts in this way only to precise hits, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (you will probably have to rethink this value and give a smaller one here).
+* **Mag Deflector** - the second passive-aggressive weapon :) . In case of a direct hit on a tank (and shield), it causes the hit point to move randomly to the left or right side of the protected tank, but not very far, so you can get "shrapnel" with stronger weapons. As in the case of **Bouncy Castle**, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (probably here too you will have to rethink this value and give a smaller one).
+* **Nuclear Winter** - adds nothing, takes nothing away :) - in fact, it is not so much a defensive weapon as a double-edged one. It floods the area with "radioactive" fallout, which is ordinary soil. If you do not have at hand any weapon that digs up the terrain, and for that a shield (preferably disposable), then after such "fallout" you will have to shoot yourself - because being underground is otherwise impossible. Alternatively, **White Flag** always remains.
+* **Long Schlong** - a special weapon :) - Costs a lot, doesn't really help with anything (except possibly digging yourself out but only when slightly buried but it has a cool name and looks cool :) - It can be activated independently of other defensive weapons and remains active until the end of the round (it cannot be deactivated).
 
-Due to the different operation of MIRV weapons, Auto Defense and Mag Deflector only use the shielding function when hit by these weapons.
+Due to the different operation of **MIRV** weapons, **Auto Defense** and **Mag Deflector** only use the shielding function when hit by these weapons.
 
-In addition, none of the shields protect against Napalm. Auto Defense or Mag Deflector on a direct hit will deflect it or carry it past, but just hit very close to a tank and its shield will not work.
+In addition, none of the shields protect against **Napalm**. **Auto Defense** or **Mag Deflector** on a direct hit will deflect it or carry it past, but just hit very close to a tank and its shield will not work.
 
-White Flag and Nuclear Winter weapons, when selected, require activation, this is accomplished by "firing a shot" after selection of that weapon. Of course, the shot of the offensive weapon is then not fired, but only the selected defensive weapon is activated.
+**White Flag** and **Nuclear Winter** weapons, when selected, require activation, this is accomplished by "firing a shot" after selection of that weapon. Of course, the shot of the offensive weapon is then not fired, but only the selected defensive weapon is activated.
 
-You can only have one defensive weapon active at a time (except Long Schlong of course :) ). We can always change the decision and activate another defensive weapon or deactivate White Flag before firing.
+You can only have one defensive weapon active at a time (except **Long Schlong** of course :) ). We can always change the decision and activate another defensive weapon or deactivate **White Flag** before firing.
 
 And of course, activating a weapon when we already have some other weapon activated causes the loss of the previous one (no returns :) ).

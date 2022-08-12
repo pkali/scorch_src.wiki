@@ -85,9 +85,9 @@ In addition, the tank that won the round has a gain parameter (captured energy f
 Specifically:
 
 After each round:
-```money = money + (2 * (gain + energy))
+`money = money + (2 * (gain + energy))
 money = money - lose
-if money < 0 then money = 0
+if money < 0 then money = 0`
 
 (at the start of each round gain and loose have a value of 0)
 

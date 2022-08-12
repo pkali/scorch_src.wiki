@@ -180,6 +180,6 @@ In addition, none of the shields protect against **Napalm**. **Auto Defense** or
 
 **White Flag** and **Nuclear Winter** weapons, when selected, require activation, this is accomplished by "firing a shot" after selection of that weapon. Of course, the shot of the offensive weapon is then not fired, but only the selected defensive weapon is activated.
 
-You can only have one defensive weapon active at a time (except **Long Schlong** of course :) ). We can always change the decision and activate another defensive weapon or deactivate **White Flag** before firing.
+You can only have one defensive weapon active at a time (except **Long Schlong** of course :) ). You can always change the decision and activate another defensive weapon or deactivate **White Flag** before firing.
 
 And of course, activating a weapon when we already have some other weapon activated causes the loss of the previous one (no returns :) ).

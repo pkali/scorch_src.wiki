@@ -1,8 +1,8 @@
 Basic instruction manual:
 
-You can play using the keyboard (all functionality) or the joystick (all functionality necessary for gameplay).
+You can play using the keyboard (all functionality) or the joystick in the first port (all functionality necessary for gameplay).
 
-1. Game Option Selection.
+# 1. Game Option Selection.
 
 On the first screen, we can configure gameplay options:
 * number of players (2 - 6) includes both human and computer-controlled players
@@ -18,21 +18,21 @@ Select options with cursor keys or joystick.
 
 The [RETURN] key or Joystick button moves to the next screen.
 
-2. Entering the name of players and selecting the level of computer-controlled players
+# 2. Entering the name of players and selecting the level of computer-controlled players
 
 The second screen is repeated for each player, where you can use the cursor keys or joystick to select whether the tank will be driven by a human (HUMAN option) or a computer (other options). At the same time, you can enter the name of the selected player from the keyboard.
 When you press the [RETURN] key or the joystick button, the screen switches to the next player until the difficulty levels for each player are selected.
 
 If the name is not entered (because, for example, we operate only with the joystick), it will be supplemented with the default name.
 
-3. Shopping screen (before each round)
+# 3. Shopping screen (before each round)
 
 On this screen you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right realize the purchase of the indicated weapon.
 
 The [RETURN] key or joystick button moves to the next player's shopping screen.
 (Of course, for computer players, this screen does not appear)
 
-4. The main screen of the game
+# 4. The main screen of the game
 
 The status line shows which player is currently allowed to take a shot and a set of other information:
 * player's tank name
@@ -61,9 +61,11 @@ Here the keyboardology is simple, cursor keys or joystick: left/right - change t
 * [ESC] - during the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
 
 
-# 5. And here's a rundown of the description of how each weapon works, scoring rules, etc:
+# 5. Game mechanics 
 
-##First, what we know about tank energy
+And here's a rundown of the description of how each weapon works, scoring rules, etc:
+
+## First, what we know about tank energy
 - Tanks have energy (and Ogres have layers - like an onion) - at the start of 99 units
 - Energy tanks are depleted in 3 ways:
     1. 1 unit after each shot is fired
@@ -159,8 +161,8 @@ The big points received by the player are the number of tanks that died earlier 
 
 Only these points determine the order in the summary
 
+## And now defensive weapons:
 
-And now defensive weapons:
 * White Flag - causes the surrender of the player (can sometimes be useful in a hopeless situation). The advantage is that by surrendering you don't give a big point to your opponents and don't cause one of them to gain by killing us, you also limit the loss of your energy that is also cash. And here also an important note - this is the only defensive weapon that can be deactivated. All you have to do is re-enter inventory and once again select its activation.
 * Battery - when activated, it recharges the tank's energy to full (99 units) and at the same time is the only defensive weapon that does not deactivate other defensive weapons when used.
 * Parachute - does not protect against loss of energy due to a neighboring explosion, makes you not lose energy during ONE fall. After such a fall, it deactivates and a new parachute must be activated.

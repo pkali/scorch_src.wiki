@@ -2,53 +2,68 @@ Basic instruction manual:
 
 You can play using the keyboard (all functionality) or the joystick (all functionality necessary for gameplay).
 
-1 Game Option Selection.
+1. Game Option Selection.
+
 On the first screen, we can configure gameplay options:
-    • number of players (2 - 6) includes both human and computer-controlled players
-    • the initial amount of cash of each player (2k is the optimal value we chose, but for short games it is worth choosing a higher value)
-    • gravity
-    • maximum wind strength (wind is drawn at the beginning of each round, here we can choose how strong it can be)
-    • number of rounds played
-    • Missile speed (does not affect the flight path - only changes the apparent drawing speed - does not change anything in the gameplay itself)
-    • frequency of suicides :) - if for a number of turns the game has not recorded hits (tanks are constantly shooting inaccurately) one of such misses tanks commits suicide - here we determine how long they can "shoot in the void" :) - if only people play the optimal setting is "norms", in the case of computer-controlled players ... at will.
-    • The height (and undulation) of the mountains from almost flat (NL - Kingdom of the Netherlands), to soaring and high (NP - Federal Democratic Republic of Nepal)
+* number of players (2 - 6) includes both human and computer-controlled players
+* the initial amount of cash of each player (2k is the optimal value we chose, but for short games it is worth choosing a higher value)
+* gravity
+* maximum wind strength (wind is drawn at the beginning of each round, here we can choose how strong it can be)
+* number of rounds played
+* Missile speed (does not affect the flight path - only changes the apparent drawing speed - does not change anything in the gameplay itself)
+* frequency of suicides :) - if for a number of turns the game has not recorded hits (tanks are constantly shooting inaccurately) one of such misses tanks commits suicide - here we determine how long they can "shoot in the void" :) - if only people play the optimal setting is "norms", in the case of computer-controlled players ... at will.
+ * The height (and undulation) of the mountains from almost flat (NL - Kingdom of the Netherlands), to soaring and high (NP - Federal Democratic Republic of Nepal)
+
 Select options with cursor keys or joystick.
+
 The [RETURN] key or Joystick button moves to the next screen.
 
-2. entering the name of players and selecting the level of computer-controlled players
+2. Entering the name of players and selecting the level of computer-controlled players
+
 The second screen is repeated for each player, where you can use the cursor keys or joystick to select whether the tank will be driven by a human (HUMAN option) or a computer (other options). At the same time, you can enter the name of the selected player from the keyboard.
 When you press the [RETURN] key or the joystick button, the screen switches to the next player until the difficulty levels for each player are selected.
+
 If the name is not entered (because, for example, we operate only with the joystick), it will be supplemented with the default name.
 
-3. shopping screen (before each round)
-On this screen you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right realize the purchase of the indicated weapon.
-The [RETURN] key or joystick button moves to the next player's shopping screen.
-(Of course, for computer gamers, this screen does not appear)
+3. Shopping screen (before each round)
 
-4. the main screen of the game
+On this screen you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right realize the purchase of the indicated weapon.
+
+The [RETURN] key or joystick button moves to the next player's shopping screen.
+(Of course, for computer players, this screen does not appear)
+
+4. The main screen of the game
+
 The status line shows which player is currently allowed to take a shot and a set of other information:
-    • player's tank name
-    • currently selected offensive weapon
-    • the player's remaining energy points and if he has an active defensive weapon that has his energy resource - in parentheses this resource
-    • the angle of the barrel set by the player and the direction of its inclination
-    • the shot strength set by the player (the maximum shot strength is limited by the player's energy - it can not exceed the energy * 10 . This means that having a small amount of energy, we can fire weaker shots
-    • number of the current round of the game
-    • wind speed and direction
-    • in parentheses the name of the active defensive weapon - if there is any activated by the player
+* player's tank name
+* currently selected offensive weapon
+* the player's remaining energy points and if he has an active defensive weapon that has his energy resource - in parentheses this resource
+* the angle of the barrel set by the player and the direction of its inclination
+* the shot strength set by the player (the maximum shot strength is limited by the player's energy - it can not exceed the energy * 10 . This means that having a small amount of energy, we can fire weaker shots
+* number of the current round of the game
+* wind speed and direction
+* in parentheses the name of the active defensive weapon - if there is any activated by the player
+
 Here the keyboardology is simple, cursor keys or joystick: left/right - change the angle of the barrel, up/down - change the setting of the force of the shot.
+
 [SPACE] or joystick button pressed briefly - firing a shot
+
 [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory)
+
 key [I] or longer holding the joystick button - go to Inventory
+
 Inventory is a screen (actually two) twinned with the shopping screen. The rules of movement are identical except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
+
 [M] key - disable/enable background music
+
 [S] key - disable/enable effect sounds.
+
+[START] - speed up some game animations
 
 During the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
 
 
-And here's a rundown of the description of how each weapon works, scoring rules, etc:
-
-—-----------------------
+5. And here's a rundown of the description of how each weapon works, scoring rules, etc:
 
 First, what we know about tank energy
 - Tanks have energy (and Ogres have layers - like an onion) - at the start of 99 units
@@ -58,49 +73,62 @@ First, what we know about tank energy
     3. at the moment of hitting a tank or next to it some projectile - and here the amount of energy subtracted depends on the distance from the center of the explosion and the type/power of the projectile.
 
 How energy subtraction works (and makes money!)
+
 After each round the amount of money gained/lost is calculated this is done on the basis of two variables accumulated by each tank during the round. These variables are:
+
 gain - energy "captured" from hit tanks (also if you hit yourself :) and here's the catch, if you have very little energy left it may be profitable to hit yourself with a powerful weapon!
+
 lose - energy lost due to explosion/fall (and here it is important to count the total loss of energy even if the tank has less at the time of the hit).
+
 In addition, the tank that won the round has a gain parameter (captured energy from tanks hit) increased by the energy remaining at the end of the round (because it did not die and should have it - although it also happens otherwise :) )
 
 Specifically:
+
 After each round:
-money = money + (2 * (gain + energy))
+```money = money + (2 * (gain + energy))
 money = money - lose
-if money < 0 then money = 0
+if money < 0 then money = 0```
 
 (at the start of each round gain and loose have a value of 0)
 
 During a round, if another tank is hit as a result of a shot fired by a tank, the tank firing the shot "gets the energy" taken away from the hit tank.
+
 tank firing a shot:
-gain = gain + EnergyDecrease
+
+`gain = gain + EnergyDecrease`
+
 tank hit:
-loose = loose + EnergyDecrease
 
-Where EnergyDecrease is the loss of energy due to a hit.
+`lose = lose + EnergyDecrease`
 
-Of course, at the same time the hit tank loses the amount of energy stored in EnergyDecrease, except that here the loss can not exceed the energy held.
+Where `EnergyDecrease` is the loss of energy due to a hit.
+
+Of course, at the same time the hit tank loses the amount of energy stored in `EnergyDecrease`, except that here the loss can not exceed the energy held.
 
 Note that the screen representation of money has an extra 0 added at the end so we actually have 10 times more cash than the above calculation shows :)
 
 How the hit works.
-Each weapon that results in an explosion has a radius of fire (ExplosionRadius).
+
+Each weapon that results in an explosion has a radius of fire (`ExplosionRadius`).
+
 After the explosion, every tank in its range loses energy.
-The way it works is that the distance of the hit tank from the center of the explosion is calculated, the ExplosionRadius reduced by this distance is multiplied by 8 and the result is EnergyDecrease.
+
+The way it works is that the distance of the hit tank from the center of the explosion is calculated, the `ExplosionRadius` reduced by this distance is multiplied by 8 and the result is `EnergyDecrease`.
+
 That is, in the case of hitting a tank centrally:
-EnergyDecrease = ExplosionRadius * 8
+`EnergyDecrease = ExplosionRadius * 8`
 and with each pixel farther from the center, 8 fewer units are lost.
-I don't know if it's understandable - I do :)
+
+I don't know if it's understandable - I do understand it :)
+
 For example, if a tank is hit centrally with a Baby Missile - it is subtracted 88 units of energy (11 * 8), which also means that when this missile hits at a distance of 12 pixels from the tank - it does not lose energy at all.
 
-And here are the ExplosionRadius values for each weapon:
+And here are the `ExplosionRadius` values for each weapon:
 
-Baby Missile
-11
-Missile
-17
-Baby Nuke
-25
+|Baby Missile|11|
+|Missile|17|
+|Baby Nuke|25|
+
 Nuke
 31
 LeapFrog

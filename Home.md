@@ -125,9 +125,9 @@ For example, if a tank is hit centrally with a Baby Missile - it is subtracted 8
 
 And here are the `ExplosionRadius` values for each weapon:
 
-|Baby Missile|11|
-|Missile|17|
-|Baby Nuke|25|
+Baby Missile | 11
+Missile | 17
+Baby Nuke | 25
 
 Nuke
 31

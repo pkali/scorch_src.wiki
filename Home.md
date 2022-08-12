@@ -124,10 +124,11 @@ I don't know if it's understandable - I do understand it :)
 For example, if a tank is hit centrally with a Baby Missile - it is subtracted 88 units of energy (11 * 8), which also means that when this missile hits at a distance of 12 pixels from the tank - it does not lose energy at all.
 
 And here are the `ExplosionRadius` values for each weapon:
-
-Baby Missile | 11
-Missile | 17
-Baby Nuke | 25
+| Weapon | `ExplosionRadius` |
+| --- | --- |
+| Baby Missile | 11 |
+| Missile | 17 |
+| Baby Nuke | 25 |
 
 Nuke
 31

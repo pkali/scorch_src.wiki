@@ -129,59 +129,32 @@ And here are the `ExplosionRadius` values for each weapon:
 | Baby Missile | 11 |
 | Missile | 17 |
 | Baby Nuke | 25 |
-
-Nuke
-31
-LeapFrog
-17 15 13
-Funky Bomb
-21 11 (* 5)
-MIRV
-17 (* 5)
-Death's Head
- 31 (* 5)
-Napalm
-x 40 (this weapon is different and the distance from the center is not determined, simply any tank within range of the flames loses 40 units of energy - the ExplosionRadius variable is not used)
-Hot Napalm
-x 80 (principle as in Napalm)
-Baby Roller
-11
-Roller
-21
-Heavy Roller
-31
-Riot Charge
-31
-Riot Blast
-0 (in truth - 61 but with these weapons it is not taken into account when counting energy loss only the width of the ground to fall)
-Riot Bomb
-17
-Heavy Riot Bomb
-29
-Baby Digger
-0 (60 - as in Riot Blast)
-Digger
-0 (60 - as above)
-Heavy Digger
-0 (60 - as above)
-Baby Sandhog
-0 (60 - as above)
-Sandhog
-0 (60 - as above)
-Heavy Sandhog
-0 (60 - as above)
-Dirt Clod
-12
-Dirt Ball
-22
-Ton of Dirt
- 31
-Liquid Dirt
-0 (maybe it's worth changing?)
-Dirt Charge
-0 (61 - as above)
-Laser
-x 100 (but here it is also different - equally 100 only in the case of a direct hit, the ExplosionRadius variable is not used, so there is no multiplication by 8 - we simply subtract 100 units of energy - that is, the tank always dies).
+| Nuke | 31 |
+| LeapFrog| 17 15 13 |
+| Funky Bomb | 21 11 (* 5) |
+| MIRV | 17 (* 5) |
+| Death's Head | 31 (* 5) |
+| Napalm | x 40 (this weapon is different and the distance from the center is not determined, simply any tank within range of the flames loses 40 units of energy - the ExplosionRadius variable is not used) |
+| Hot Napalm | x 80 (the same principle as in Napalm) |
+| Baby Roller | 11 |
+| Roller | 21 |
+| Heavy Roller | 31 |
+| Riot Charge | 31 |
+| Riot Blast | 0 (in reality - 61 but with these weapons it is not taken into account when counting energy loss only the width of the ground to fall) |
+| Riot Bomb | 17 |
+| Heavy Riot Bomb | 29 |
+| Baby Digger | 0 (60 - as in Riot Blast) |
+| Digger | 0 (60 - as above) |
+| Heavy Digger | 0 (60 - as above) |
+| Baby Sandhog | 0 (60 - as above) |
+| Sandhog | 0 (60 - as above) |
+| Heavy Sandhog | 0 (60 - as above) |
+| Dirt Clod | 12 |
+| Dirt Ball | 22 |
+| Ton of Dirt |  31 |
+| Liquid Dirt | 0 (maybe it's worth changing?) |
+| Dirt Charge | 0 (61 - as above) |
+| Laser | x 100 (but here it is also different - equally 100 only in the case of a direct hit, the `ExplosionRadius` variable is not used, so there is no multiplication by 8 - we simply subtract 100 units of energy - that is, the tank always dies).|
 
 The big points received by the player are the number of tanks that died earlier than him. If any of the other tanks capitulated earlier (White Flag) is not added to those that died and does not give points.
 Only these points determine the order in the summary

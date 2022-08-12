@@ -50,8 +50,7 @@ Here the keyboardology is simple, cursor keys or joystick: left/right - change t
 
 * [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory)
 
-* [I] or longer holding the joystick button - go to Inventory
-Inventory is a screen (actually two) twinned with the shopping screen. The rules of movement are identical except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
+* [I] or longer holding the joystick button - go to Inventory. It is a screen (actually two) with the shopping screen. The rules of movement are identical except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
 
 * [M] key - disable/enable background music
 
@@ -62,41 +61,41 @@ Inventory is a screen (actually two) twinned with the shopping screen. The rules
 * [ESC] - during the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
 
 
-5. And here's a rundown of the description of how each weapon works, scoring rules, etc:
+# 5. And here's a rundown of the description of how each weapon works, scoring rules, etc:
 
-First, what we know about tank energy
+##First, what we know about tank energy
 - Tanks have energy (and Ogres have layers - like an onion) - at the start of 99 units
 - Energy tanks are depleted in 3 ways:
     1. 1 unit after each shot is fired
     2. While falling (one pixel down 2 units)
     3. at the moment of hitting a tank or next to it some projectile - and here the amount of energy subtracted depends on the distance from the center of the explosion and the type/power of the projectile.
 
-How energy subtraction works (and makes money!)
+## How energy subtraction works (and makes money!)
 
 After each round the amount of money gained/lost is calculated this is done on the basis of two variables accumulated by each tank during the round. These variables are:
 
-gain - energy "captured" from hit tanks (also if you hit yourself :) and here's the catch, if you have very little energy left it may be profitable to hit yourself with a powerful weapon!
+`gain` - energy "captured" from hit tanks (also if you hit yourself :) and here's the catch, if you have very little energy left it may be profitable to hit yourself with a powerful weapon!
 
-lose - energy lost due to explosion/fall (and here it is important to count the total loss of energy even if the tank has less at the time of the hit).
+`lose` - energy lost due to explosion/fall (and here it is important to count the total loss of energy even if the tank has less at the time of the hit).
 
 In addition, the tank that won the round has a gain parameter (captured energy from tanks hit) increased by the energy remaining at the end of the round (because it did not die and should have it - although it also happens otherwise :) )
 
 Specifically:
 
-After each round:
-`money = money + (2 * (gain + energy))
-money = money - lose
-if money < 0 then money = 0`
+### After each round:
+`money = money + (2 * (gain + energy))`
+`money = money - lose`
+`if money < 0 then money = 0`
 
-(at the start of each round gain and loose have a value of 0)
+(at the start of each round `gain` and `lose` have a value of 0)
 
 During a round, if another tank is hit as a result of a shot fired by a tank, the tank firing the shot "gets the energy" taken away from the hit tank.
 
-tank firing a shot:
+### For tank firing a shot:
 
 `gain = gain + EnergyDecrease`
 
-tank hit:
+### Tank being hit:
 
 `lose = lose + EnergyDecrease`
 
@@ -106,7 +105,7 @@ Of course, at the same time the hit tank loses the amount of energy stored in `E
 
 Note that the screen representation of money has an extra 0 added at the end so we actually have 10 times more cash than the above calculation shows :)
 
-How the hit works.
+## How the hit works.
 
 Each weapon that results in an explosion has a radius of fire (`ExplosionRadius`).
 

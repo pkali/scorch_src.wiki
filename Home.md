@@ -6,7 +6,7 @@ You can play using the keyboard (all functionality) or the joystick in the first
 
 On the first screen, we can configure gameplay options:
 * number of players (2 - 6) includes both human and computer-controlled players
-* the initial amount of cash of each player (2k is the optimal value we chose, but for short games it is worth choosing a higher value)
+* the initial amount of cash of each player (2k is the optimal value we chose, but for short games, it is worth choosing a higher value)
 * gravity
 * maximum wind strength (wind is drawn at the beginning of each round, here we can choose how strong it can be)
 * number of rounds played
@@ -27,7 +27,7 @@ If the name is not entered (because, for example, we operate only with the joyst
 
 ## 3. Shopping screen (before each round)
 
-On this screen you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right realize the purchase of the indicated weapon.
+On this screen, you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right realize the purchase of the indicated weapon.
 
 The [RETURN] key or joystick button moves to the next player's shopping screen.
 (Of course, for computer players, this screen does not appear)
@@ -35,14 +35,14 @@ The [RETURN] key or joystick button moves to the next player's shopping screen.
 ## 4. The main screen of the game
 
 The status line shows which player is currently allowed to take a shot and a set of other information:
-* player's tank name
-* currently selected offensive weapon
-* the player's remaining energy points and if he has an active defensive weapon that has his energy resource - in parentheses this resource
-* the angle of the barrel set by the player and the direction of its inclination
-* the shot strength set by the player (the maximum shot strength is limited by the player's energy - it can not exceed the energy * 10 . This means that having a small amount of energy, we can fire weaker shots
-* number of the current round of the game
-* wind speed and direction
-* in parentheses the name of the active defensive weapon - if there is any activated by the player
+* player's tank name,
+* currently selected offensive weapon,
+* the player's remaining energy points and if he has an active defensive weapon that has his energy resource - in parentheses this resource,
+* the angle of the barrel set by the player and the direction of its inclination,
+* the shot strength set by the player (the maximum shot strength is limited by the player's energy - it can not exceed the energy * 10 . This means that having a small amount of energy, we can fire weaker shots,
+* number of the current round of the game,
+* wind speed and direction,
+* in parentheses is the name of the active defensive weapon - if there is any activated by the player.
 
 Here the keyboardology is simple, cursor keys or joystick: left/right - change the angle of the barrel, up/down - change the setting of the force of the shot.
 
@@ -59,6 +59,8 @@ Here the keyboardology is simple, cursor keys or joystick: left/right - change t
 * [START] - speed up some game animations
 
 * [ESC] - during the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
+
+* [O] - end the current game and jump to the Game Over screen with a summary.
 
 
 ## 5. Game mechanics 
@@ -163,12 +165,12 @@ Only these points determine the order in the summary
 
 ## 6. And now defensive weapons:
 
-* **White Flag** - causes the surrender of the player (can sometimes be useful in a hopeless situation). The advantage is that by surrendering you don't give a big point to your opponents and don't cause one of them to gain by killing us, you also limit the loss of your energy that is also cash. And here also an important note - this is the only defensive weapon that can be deactivated. All you have to do is re-enter inventory and once again select its activation.
+* **White Flag** - causes the surrender of the player (can sometimes be useful in a hopeless situation). The advantage is that by surrendering you don't give a big point to your opponents and don't cause one of them to gain by killing us, you also limit the loss of your energy and also cash. An important note - this is the only defensive weapon that can be deactivated. All you have to do is re-enter inventory and once again select its activation.
 * **Battery** - when activated, it recharges the tank's energy to full (99 units) and at the same time is the only defensive weapon that does not deactivate other defensive weapons when used.
 * **Parachute** - does not protect against loss of energy due to a neighboring explosion, makes you not lose energy during ONE fall. After such a fall, it deactivates and a new parachute must be activated.
-* **Shield** - the simplest shield works exactly the opposite of **Parachute**, it does not protect against energy loss while falling, instead it protects against energy loss caused by ONE adjacent explosion. It protects once, no matter how strong the explosion is (whether it's just a "scratch" or a direct hit with a nuke) and deactivates immediately afterwards.
+* **Shield** - the simplest shield works exactly the opposite of **Parachute**, it does not protect against energy loss while falling, instead it protects against energy loss caused by ONE adjacent explosion. It protects once, no matter how strong the explosion is (whether it's just a "scratch" or a direct hit with a nuke), and deactivates immediately afterward.
 * **Heavy Shield** - a shield with its own energy (at the start of 99 units), it works the same as **Shield** (does not protect against falling) with the exception that it has its own energy resource. When exploding, the energy of this shield is reduced first, and if it reaches 0, the shield deactivates and further reduces the tank's energy. Due to this action, a tank with this type of shield can be "killed" by undermining it, because falling reduces the energy of the tank and not the shield.
-* **Force Shield** - the strongest shield - works just like Heavy Shield only that it is combined with **Parachute**. What is important in its case, falling does not take energy away from the shield or the tank. It is only taken away by hits.
+* **Force Shield** - the strongest shield - works just like Heavy Shield only that it is combined with **Parachute**. What is important in this case, falling does not take energy away from the shield or the tank. It is only taken away by hits.
 * **Bouncy Castle** - a passive-aggressive weapon :) . It works as follows. In case of a direct hit on the tank (and cover), it causes the projectile to "bounce" in the opposite direction with the same force with which it was fired. In the absence of wind and a difference in level, the weapon then hits the tank that fired it. After such a bounce, it deactivates. As the weapon reacts in this way only to precise hits, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (you will probably have to rethink this value and give a smaller one here).
 * **Mag Deflector** - the second passive-aggressive weapon :) . In case of a direct hit on a tank (and shield), it causes the hit point to move randomly to the left or right side of the protected tank, but not very far, so you can get "shrapnel" with stronger weapons. As in the case of **Bouncy Castle**, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (probably here too you will have to rethink this value and give a smaller one).
 * **Nuclear Winter** - adds nothing, takes nothing away :) - in fact, it is not so much a defensive weapon as a double-edged one. It floods the area with "radioactive" fallout, which is ordinary soil. If you do not have at hand any weapon that digs up the terrain, and for that a shield (preferably disposable), then after such "fallout" you will have to shoot yourself - because being underground is otherwise impossible. Alternatively, **White Flag** always remains.
@@ -178,7 +180,7 @@ Due to the different operation of **MIRV** weapons, **Auto Defense** and **Mag D
 
 In addition, none of the shields protect against **Napalm**. **Auto Defense** or **Mag Deflector** on a direct hit will deflect it or carry it past, but just hit very close to a tank and its shield will not work.
 
-**White Flag** and **Nuclear Winter** weapons, when selected, require activation, this is accomplished by "firing a shot" after selection of that weapon. Of course, the shot of the offensive weapon is then not fired, but only the selected defensive weapon is activated.
+**White Flag** and **Nuclear Winter** weapons, when selected, require activation, this is accomplished by "firing a shot" after the selection of that weapon. Of course, the shot of the offensive weapon is then not fired, but only the selected defensive weapon is activated.
 
 You can only have one defensive weapon active at a time (except **Long Schlong** of course :) ). You can always change the decision and activate another defensive weapon or deactivate **White Flag** before firing.
 

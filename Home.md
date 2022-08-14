@@ -45,23 +45,14 @@ The status line shows which player is currently allowed to take a shot and a set
 * in parentheses is the name of the active defensive weapon - if there is any activated by the player.
 
 Here the keyboardology is simple, cursor keys or joystick: left/right - change the angle of the barrel, up/down - change the setting of the force of the shot.
-
 * [SPACE] or joystick button pressed briefly - firing a shot
-
 * [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory)
-
 * [I] or longer holding the joystick button - go to Inventory. It is a screen (actually two) with the shopping screen. The rules of movement are identical except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
-
 * [M] key - disable/enable background music
-
 * [S] key - disable/enable effect sounds.
-
 * [START] - speed up some game animations
-
 * [ESC] - during the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
-
 * [O] - end the current game and jump to the Game Over screen with a summary.
-
 
 ## 5. Game mechanics 
 
@@ -76,7 +67,7 @@ And here's a rundown of the description of how each weapon works, scoring rules,
 
 ### How energy subtraction works (and makes money!)
 
-After each round the amount of money gained/lost is calculated this is done on the basis of two variables accumulated by each tank during the round. These variables are:
+After each round, the amount of money gained/lost is calculated this is done on the basis of two variables accumulated by each tank during the round. These variables are:
 
 `gain` - energy "captured" from hit tanks (also if you hit yourself :) and here's the catch, if you have very little energy left it may be profitable to hit yourself with a powerful weapon!
 
@@ -105,7 +96,7 @@ During a round, if another tank is hit as a result of a shot fired by a tank, th
 
 Where `EnergyDecrease` is the loss of energy due to a hit.
 
-Of course, at the same time the hit tank loses the amount of energy stored in `EnergyDecrease`, except that here the loss can not exceed the energy held.
+Of course, at the same time, the hit tank loses the amount of energy stored in `EnergyDecrease`, except that here the loss can not exceed the energy held.
 
 Note that the screen representation of money has an extra 0 added at the end so we actually have 10 times more cash than the above calculation shows :)
 
@@ -172,13 +163,13 @@ Only these points determine the order in the summary
 * **Heavy Shield** - a shield with its own energy (at the start of 99 units), it works the same as **Shield** (does not protect against falling) with the exception that it has its own energy resource. When exploding, the energy of this shield is reduced first, and if it reaches 0, the shield deactivates and further reduces the tank's energy. Due to this action, a tank with this type of shield can be "killed" by undermining it, because falling reduces the energy of the tank and not the shield.
 * **Force Shield** - the strongest shield - works just like Heavy Shield only that it is combined with **Parachute**. What is important in this case, falling does not take energy away from the shield or the tank. It is only taken away by hits.
 * **Bouncy Castle** - a passive-aggressive weapon :) . It works as follows. In case of a direct hit on the tank (and cover), it causes the projectile to "bounce" in the opposite direction with the same force with which it was fired. In the absence of wind and a difference in level, the weapon then hits the tank that fired it. After such a bounce, it deactivates. As the weapon reacts in this way only to precise hits, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (you will probably have to rethink this value and give a smaller one here).
-* **Mag Deflector** - the second passive-aggressive weapon :) . In case of a direct hit on a tank (and shield), it causes the hit point to move randomly to the left or right side of the protected tank, but not very far, so you can get "shrapnel" with stronger weapons. As in the case of **Bouncy Castle**, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (probably here too you will have to rethink this value and give a smaller one).
+* **Mag Deflector** - the second passive-aggressive weapon :) . In case of a direct hit on a tank (and shield), it causes the hit point to move randomly to the left or right side of the protected tank, but not very far, so you can get "shrapnel" with stronger weapons. As in the case of **Bouncy Castle**, it is also a shield that corresponds to the action of **Heavy Shield** and has 99 units at the start (probably here we will have also to rethink this value and give a smaller one).
 * **Nuclear Winter** - adds nothing, takes nothing away :) - in fact, it is not so much a defensive weapon as a double-edged one. It floods the area with "radioactive" fallout, which is ordinary soil. If you do not have at hand any weapon that digs up the terrain, and for that a shield (preferably disposable), then after such "fallout" you will have to shoot yourself - because being underground is otherwise impossible. Alternatively, **White Flag** always remains.
 * **Long Schlong** - a special weapon :) - Costs a lot, doesn't really help with anything (except possibly digging yourself out but only when slightly buried but it has a cool name and looks cool :) - It can be activated independently of other defensive weapons and remains active until the end of the round (it cannot be deactivated).
 
-Due to the different operation of **MIRV** weapons, **Auto Defense** and **Mag Deflector** only use the shielding function when hit by these weapons.
+Due to the different operations of **MIRV** weapons, **Bouncy Castle** and **Mag Deflector** only use the shielding function when hit by these weapons.
 
-In addition, none of the shields protect against **Napalm**. **Auto Defense** or **Mag Deflector** on a direct hit will deflect it or carry it past, but just hit very close to a tank and its shield will not work.
+In addition, none of the shields protect against **Napalm**. **Bouncy Castle** or **Mag Deflector** on a direct hit will deflect it or carry it past, but just hit very close to a tank and its shield will not work.
 
 **White Flag** and **Nuclear Winter** weapons, when selected, require activation, this is accomplished by "firing a shot" after the selection of that weapon. Of course, the shot of the offensive weapon is then not fired, but only the selected defensive weapon is activated.
 

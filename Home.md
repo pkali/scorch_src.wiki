@@ -4,14 +4,14 @@ You can play using the keyboard (all functionality) or the joystick in the first
 
 ## 1. Game Option Selection.
 
-On the first screen, we can configure gameplay options:
+On the first screen, you can configure gameplay options:
 * number of players (2 - 6) includes both human and computer-controlled players
-* the initial amount of cash of each player (2k is the optimal value we chose, but for short games, it is worth choosing a higher value)
+* the initial amount of cash of each player (2K is the optimal value we chose, but for short games, it is worth choosing a higher value)
 * gravity
 * maximum wind strength (wind is drawn at the beginning of each round, here we can choose how strong it can be)
-* number of rounds played
-* Missile speed (does not affect the flight path - only changes the apparent drawing speed - does not change anything in the gameplay itself)
-* frequency of suicides :) - if for a number of turns the game has not recorded hits (tanks are constantly shooting inaccurately) one of such misses tanks commits suicide - here we determine how long they can "shoot in the void" :) - if only people play the optimal setting is "norms", in the case of computer-controlled players ... at will.
+* number of rounds in a game
+* missile speed (does not affect the flight path - only changes the apparent missile speed - does not change anything in the gameplay itself)
+* frequency of suicides :) - if for a number of turns the game has not recorded hits (tanks are constantly shooting inaccurately), after one of such misses a tank commits suicide - here we determine how long they can "shooting for the stars" :) - if only people play the optimal setting is "norm", in the case of computer-controlled players ... you choose.
  * The height (and undulation) of the mountains from almost flat (NL - Kingdom of the Netherlands), to soaring and high (NP - Federal Democratic Republic of Nepal)
 
 Select options with cursor keys or joystick.
@@ -20,37 +20,37 @@ The [RETURN] key or Joystick button moves to the next screen.
 
 ## 2. Entering the name of players and selecting the level of computer-controlled players
 
-The second screen is repeated for each player, where you can use the cursor keys or joystick to select whether the tank will be driven by a human (HUMAN option) or a computer (other options). At the same time, you can enter the name of the selected player from the keyboard.
+The second screen is shown for each player. Here you can use the cursor keys or joystick to select whether the tank will be driven by a human (HUMAN option) or a computer (other options). At the same time, you can enter the name of the selected player from the keyboard.
 When you press the [RETURN] key or the joystick button, the screen switches to the next player until the difficulty levels for each player are selected.
 
-If the name is not entered (because, for example, we operate only with the joystick), it will be supplemented with the default name.
+If the name is not entered (because, for example, you use a joystick only), it will be supplemented with the default name.
 
 ## 3. Shopping screen (before each round)
 
-On this screen, you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right realize the purchase of the indicated weapon.
+On this screen, you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right does the purchase of the indicated weapon.
 
 The [RETURN] key or joystick button moves to the next player's shopping screen.
-(Of course, for computer players, this screen does not appear)
+(For computer players this screen is not shown.)
 
 ## 4. The main screen of the game
 
 The status line shows which player is currently allowed to take a shot and a set of other information:
 * player's tank name,
 * currently selected offensive weapon,
-* the player's remaining energy points and if he has an active defensive weapon that has his energy resource - in parentheses this resource,
-* the angle of the barrel set by the player and the direction of its inclination,
-* the shot strength set by the player (the maximum shot strength is limited by the player's energy - it can not exceed the energy * 10 . This means that having a small amount of energy, we can fire weaker shots,
-* number of the current round of the game,
+* the player's remaining energy points and if he has an active defensive weapon that has its energy - in parentheses the energy level,
+* the angle and the direction of the barrel set by the player,
+* the shot strength set by the player (the maximum shot strength is limited by the player's energy - it can not exceed the energy * 10 . This means that you can fire weaker shots only when having a small amount of energy,
+* the current round number,
 * wind speed and direction,
 * in parentheses is the name of the active defensive weapon - if there is any activated by the player.
 
-Here the keyboardology is simple, cursor keys or joystick: left/right - change the angle of the barrel, up/down - change the setting of the force of the shot.
-* [SPACE] or joystick button pressed briefly - firing a shot
-* [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory)
-* [I] or longer holding the joystick button - go to Inventory. It is a screen (actually two) with the shopping screen. The rules of movement are identical except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
-* [M] key - disable/enable background music
+The keyboard controls here are simple, cursor keys or joystick: left/right - change the angle of the barrel, up/down - change the the force of the shot.
+* [SPACE] or joystick button pressed briefly - firing a shot.
+* [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory).
+* [I] or longer holding the joystick button - go to Inventory. It is a screen (actually two) with the same layout as the shopping menu, it also works similarly except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
+* [M] key - disable/enable background music.
 * [S] key - disable/enable effect sounds.
-* [START] - speed up some game animations
+* [START] - speed up some game animations.
 * [ESC] - during the entire game at any time (unless the computer is playing, then sometimes you have to wait a while) you can press the [ESC] key, which allows you to abort the game and return to the beginning (of course, there is protection against accidental pressing).
 * [O] - end the current game and jump to the Game Over screen with a summary.
 
@@ -59,21 +59,21 @@ Here the keyboardology is simple, cursor keys or joystick: left/right - change t
 And here's a rundown of the description of how each weapon works, scoring rules, etc:
 
 ### First, what we know about tank energy
-- Tanks have energy (and Ogres have layers - like an onion) - at the start of 99 units
-- Energy tanks are depleted in 3 ways:
-    1. 1 unit after each shot is fired
-    2. While falling (one pixel down 2 units)
-    3. at the moment of hitting a tank or next to it some projectile - and here the amount of energy subtracted depends on the distance from the center of the explosion and the type/power of the projectile.
+- Tanks have energy (and Ogres have layers - like an onion) - 99 units at the start of a round.
+- Energy of tanks is depleted in 3 ways:
+    1. one unit after firing each shot,
+    2. while falling (one pixel down takes 2 units of energy),
+    3. when a projectile hits a tank or its proximity. The amount of energy subtracted depends on the distance from the center of the explosion and the type/power of the projectile.
 
 ### How energy subtraction works (and makes money!)
 
-After each round, the amount of money gained/lost is calculated this is done on the basis of two variables accumulated by each tank during the round. These variables are:
+After each round, the amount of money gained/lost is calculated. This is done on the basis of two variables accumulated by each tank during the round. These variables are:
 
-`gain` - energy "captured" from hit tanks (also if you hit yourself :) and here's the catch, if you have very little energy left it may be profitable to hit yourself with a powerful weapon!
+`gain` - energy "captured" from hit tanks (also when you hit yourself :) and here's the catch, if you have very little energy left it may be profitable to hit yourself with a powerful weapon!
 
-`lose` - energy lost due to explosion/fall (and here it is important to count the total loss of energy even if the tank has less at the time of the hit).
+`lose` - energy lost due to explosion/fall (important - the total potential loss of energy is taken into account even if the tank has less at the time of the hit).
 
-In addition, the tank that won the round has a gain parameter (captured energy from tanks hit) increased by the energy remaining at the end of the round (because it did not die and should have it - although it also happens otherwise :) )
+In addition, the tank that won the round has a `gain` parameter (captured energy from tanks hit) increased by the energy remaining at the end of the round (because it did not die and should have it - although the survival of the fittest is not guaranteed :) )
 
 Specifically:
 

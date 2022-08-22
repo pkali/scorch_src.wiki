@@ -76,7 +76,9 @@ Konkretnie:
 
 ### Po każdej rundzie:
 `money = money + (2 * (gain+energy))`
+
 `money = money - lose`
+
 `if money <0 then money=0`
 
 (na starcie każdej rundy `gain` i `lose` mają wartość 0)
@@ -100,10 +102,14 @@ Każda broń, która skutkuje eksplozją, ma swój promień rażenia (`Explosion
 Po eksplozji każdy czołg w jej zasięgu traci energię.
 
 Działa to tak, że obliczana jest odległość trafianego czołgu od centrum eksplozji, zmniejszony o tę odległość ExplosionRadius jest mnożony przez 8 i w wyniku otrzymujemy `EnergyDecrease`.
+
 Czyli w przypadku trafienia centralnie w czołg:
 `EnergyDecrease = ExplosionRadius * 8`
+
 a z każdym pikselem dalej od centrum ubywa o 8 jednostek mniej.
+
 Nie wiem czy to zrozumiałe - ja rozumiem :)
+
 Przykładowo, jeśli czołg zostanie trafiony centralnie przy pomocy Baby Missile - odejmowane jest mu 88 jednostek energii (11 * 8), co także oznacza, że przy trafieniu tym pociskiem w odległości 12 pikseli od czołgu - nie traci on energii wcale.
 
 A oto wartości promienia rażenia (ExplosionRadius) dla poszczególnych broni:

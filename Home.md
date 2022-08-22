@@ -27,9 +27,11 @@ If the name is not entered (because, for example, you use a joystick only), it w
 
 ## 3. Shopping screen (before each round)
 
-On this screen, you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the movement of the joystick to the left change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right does the purchase of the indicated weapon.
+On this screen, you can make purchases of offensive and defensive weapons. Only those weapons that the player can afford are visible, along with information about the price and the number of units of a given weapon that will be obtained for that price. The information on the screen probably needs no more description. We move through the lists with the cursor keys (up and down) or with the joystick, the [TAB] key or the left arrow or the left joystick tilt change the screen to defensive or offensive weapons, the [SPACE] key or the right arrow and also the joystick to the right does the purchase of the indicated weapon.
 
-The [RETURN] key or joystick button moves to the next player's shopping screen.
+The [RETURN] key or the joystick button press switches to the defensive weapon activation screen. Here you can activate previously bought defensive (or offensive after switching with [TAB], etc) weapons. This makes it possible to activate shields and others before the round starts.
+
+Another [RETURN] key or joystick button press switches to the next player's shopping screen.
 (For computer players this screen is not shown.)
 
 ## 4. The main screen of the game
@@ -48,6 +50,7 @@ The keyboard controls here are simple, cursor keys or joystick: left/right - cha
 * [SPACE] or joystick button pressed briefly - firing a shot.
 * [TAB] - selection of offensive weapons (this option is not available directly with the joystick - you need to select Inventory).
 * [I] or longer holding the joystick button - go to Inventory. It is a screen (actually two) with the same layout as the shopping menu, it also works similarly except that here we don't buy weapons, but choose one of the offensive ones to shoot or activate a defensive weapon.
+* [A] - go directly to the defensive weapons activation.
 * [M] key - disable/enable background music.
 * [S] key - disable/enable effect sounds.
 * [START] - speed up some game animations.

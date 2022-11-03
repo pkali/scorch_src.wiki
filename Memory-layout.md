@@ -1,6 +1,6 @@
 2022-06-25
 
-* $80 - $f8: zpage vars
+* $60 - $f8: zpage vars
 * $0B00 - $0fff: P/M graphics (PMBASE = $0800 due to P/M gfx alignment)
 * $1010 - $2f4f: main game screen ($28 * 200 = $1f40 bytes)
 * $2f50 - $2fff: UNUSED $b0 (176 bytes)
